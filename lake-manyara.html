@@ -1537,192 +1537,468 @@
     </div>
   </section>
 
+<!-- KAVORA PRIVATE TRAVEL CONSULTATION -->
+<section id="contact" class="bg-[#F7F5EF] scroll-mt-10 px-4 py-20 sm:px-6 sm:py-28">
+  <div class="mx-auto max-w-6xl">
 
+    <!-- INTRO -->
+    <div class="mx-auto mb-12 max-w-2xl text-center sm:mb-16">
+      <div class="mb-5 flex items-center justify-center gap-3">
+        <span class="h-px w-8 bg-[#C8A96B]"></span>
+        <p class="text-[10px] font-semibold uppercase tracking-[0.28em] text-kavora-gold">
+          Your private travel consultation
+        </p>
+        <span class="h-px w-8 bg-[#C8A96B]"></span>
+      </div>
 
+      <h2 class="font-editorial text-5xl leading-[1.05] text-[#102D23] sm:text-7xl">
+        Tell us what
+        <span class="italic text-kavora-gold">moves you.</span>
+      </h2>
 
-  <!-- =====================================================
-       JAVASCRIPT
-  ====================================================== -->
+      <p class="mx-auto mt-6 max-w-xl text-sm leading-7 text-[#74786F] sm:text-base">
+        The places you dream about. The moments you want to experience.
+        The way you want to feel. Share a little with us, and let Kavora
+        begin imagining a journey that feels entirely your own.
+      </p>
 
-  <script>
+      <p class="mt-5 font-editorial text-xl italic text-[#102D23]">
+        Every extraordinary journey begins with a conversation.
+      </p>
+    </div>
 
-     const header = document.getElementById('site-header');
-    const menuToggle = document.getElementById('menu-toggle');
-    const mobileMenu = document.getElementById('mobile-menu');
-    const menuLines = document.querySelectorAll('.menu-line');
-    const mobileLinks = document.querySelectorAll('.mobile-link');
+    <!-- FORM PANEL -->
+    <div class="mx-auto max-w-4xl border border-[#E4E0D6] bg-white">
 
-    let menuOpen = false;
+      <!-- PROGRESS -->
+      <div class="border-b border-[#E4E0D6] px-5 py-6 sm:px-10">
+        <div class="mb-4 flex items-center justify-between gap-4">
+          <p id="step-label" class="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#102D23]">
+            Step 01 — The vision
+          </p>
+          <p id="step-count" class="text-xs text-[#74786F]">01 / 04</p>
+        </div>
 
+        <div class="h-[3px] w-full bg-[#EAE7DF]">
+          <div id="progress-bar" class="h-full bg-kavora-gold transition-all duration-500" style="width:25%"></div>
+        </div>
+      </div>
 
-    /* Navbar scroll state */
+      <form id="kavora-form" class="p-5 sm:p-10" novalidate>
 
-    window.addEventListener('scroll', () => {
+        <!-- STEP 1: THE VISION -->
+        <div class="form-step" data-step="0">
+          <p class="mb-2 text-[10px] font-semibold uppercase tracking-[0.22em] text-[#A17E43]">
+            First, imagine
+          </p>
+          <h3 class="font-editorial text-4xl text-[#102D23] sm:text-5xl">
+            What does your ideal escape look like?
+          </h3>
+          <p class="mt-3 text-sm leading-6 text-[#74786F]">
+            There is no right answer. Start with the feeling or experience
+            you want to take away from your journey.
+          </p>
 
-      if (window.scrollY > 40) {
+          <div class="mt-8">
+            <label for="dream" class="mb-3 block text-xs font-semibold text-[#102D23]">
+              If you could design your perfect trip, what would it feel like?
+            </label>
+            <textarea
+              id="dream"
+              name="dream"
+              rows="4"
+              placeholder="Perhaps a private safari at sunrise, a secluded island retreat, or a journey filled with culture and discovery..."
+              class="w-full resize-y border border-[#DCD8CD] bg-[#FDFCFA] p-4 text-sm text-[#102D23] outline-none transition focus:border-[#C8A96B]"
+            ></textarea>
+          </div>
 
-        header.classList.add(
-          'bg-kavora-green/95',
-          'backdrop-blur-xl',
-          'shadow-lg',
-          'shadow-black/10'
-        );
+          <div class="mt-8">
+            <p class="mb-4 text-xs font-semibold text-[#102D23]">
+              Who is this journey for?
+            </p>
+            <div class="grid grid-cols-2 gap-3 sm:grid-cols-4">
+              <label class="choice-option">
+                <input type="radio" name="travellerType" value="A couple" class="peer sr-only" />
+                <span class="choice-card">A couple</span>
+              </label>
+              <label class="choice-option">
+                <input type="radio" name="travellerType" value="Solo traveller" class="peer sr-only" />
+                <span class="choice-card">Solo</span>
+              </label>
+              <label class="choice-option">
+                <input type="radio" name="travellerType" value="Family" class="peer sr-only" />
+                <span class="choice-card">Family</span>
+              </label>
+              <label class="choice-option">
+                <input type="radio" name="travellerType" value="Friends or group" class="peer sr-only" />
+                <span class="choice-card">Friends / group</span>
+              </label>
+            </div>
+          </div>
+        </div>
 
-        header.querySelector('nav').classList.remove('h-24');
-        header.querySelector('nav').classList.add('h-20');
+        <!-- STEP 2: THE EXPERIENCE -->
+        <div class="form-step hidden" data-step="1">
+          <p class="mb-2 text-[10px] font-semibold uppercase tracking-[0.22em] text-[#A17E43]">
+            Find your kind of extraordinary
+          </p>
+          <h3 class="font-editorial text-4xl text-[#102D23] sm:text-5xl">
+            What would you love to experience?
+          </h3>
+          <p class="mt-3 text-sm leading-6 text-[#74786F]">
+            Select everything that speaks to you. We will use your interests
+            to shape the direction of your journey.
+          </p>
 
-      } else {
+          <div class="mt-8 grid grid-cols-1 gap-3 sm:grid-cols-2">
 
-        header.classList.remove(
-          'bg-kavora-green/95',
-          'backdrop-blur-xl',
-          'shadow-lg',
-          'shadow-black/10'
-        );
+            <label class="experience-option">
+              <input type="checkbox" name="experiences" value="Private safari and wildlife" class="peer sr-only" />
+              <span class="experience-card">
+                <span class="experience-number">01</span>
+                <span class="block font-editorial text-2xl">The wild</span>
+                <span class="mt-1 block text-xs leading-5 text-[#74786F]">Private safaris, wildlife and extraordinary lodges.</span>
+              </span>
+            </label>
 
-        header.querySelector('nav').classList.remove('h-20');
-        header.querySelector('nav').classList.add('h-24');
+            <label class="experience-option">
+              <input type="checkbox" name="experiences" value="Island and coastal escape" class="peer sr-only" />
+              <span class="experience-card">
+                <span class="experience-number">02</span>
+                <span class="block font-editorial text-2xl">Island serenity</span>
+                <span class="mt-1 block text-xs leading-5 text-[#74786F]">Turquoise waters, secluded beaches and slow living.</span>
+              </span>
+            </label>
 
-      }
+            <label class="experience-option">
+              <input type="checkbox" name="experiences" value="Culture and heritage" class="peer sr-only" />
+              <span class="experience-card">
+                <span class="experience-number">03</span>
+                <span class="block font-editorial text-2xl">Culture & heritage</span>
+                <span class="mt-1 block text-xs leading-5 text-[#74786F]">Local traditions, history, art and meaningful encounters.</span>
+              </span>
+            </label>
 
-    });
+            <label class="experience-option">
+              <input type="checkbox" name="experiences" value="Luxury stays and retreats" class="peer sr-only" />
+              <span class="experience-card">
+                <span class="experience-number">04</span>
+                <span class="block font-editorial text-2xl">Exceptional stays</span>
+                <span class="mt-1 block text-xs leading-5 text-[#74786F]">Distinctive villas, beautiful lodges and considered comfort.</span>
+              </span>
+            </label>
 
+            <label class="experience-option">
+              <input type="checkbox" name="experiences" value="Adventure and exploration" class="peer sr-only" />
+              <span class="experience-card">
+                <span class="experience-number">05</span>
+                <span class="block font-editorial text-2xl">Adventure</span>
+                <span class="mt-1 block text-xs leading-5 text-[#74786F]">Mountains, nature, exploration and active escapes.</span>
+              </span>
+            </label>
 
-    /* Mobile menu */
+            <label class="experience-option">
+              <input type="checkbox" name="experiences" value="Romantic or celebratory getaway" class="peer sr-only" />
+              <span class="experience-card">
+                <span class="experience-number">06</span>
+                <span class="block font-editorial text-2xl">A special occasion</span>
+                <span class="mt-1 block text-xs leading-5 text-[#74786F]">Honeymoons, anniversaries, birthdays and celebrations.</span>
+              </span>
+            </label>
 
-    function toggleMenu() {
+            <label class="experience-option sm:col-span-2">
+              <input type="checkbox" name="experiences" value="Bespoke concierge and other experiences" class="peer sr-only" />
+              <span class="experience-card">
+                <span class="experience-number">07</span>
+                <span class="block font-editorial text-2xl">Something entirely different</span>
+                <span class="mt-1 block text-xs leading-5 text-[#74786F]">A personal request, a special arrangement or an idea of your own.</span>
+              </span>
+            </label>
+          </div>
 
-      menuOpen = !menuOpen;
+          <div class="mt-8">
+            <label for="destination" class="mb-3 block text-xs font-semibold text-[#102D23]">
+              Is there a destination you have in mind?
+            </label>
+            <input
+              id="destination"
+              name="destination"
+              type="text"
+              placeholder="e.g. Serengeti, Zanzibar, Kenya, or surprise me"
+              class="form-input"
+            />
+          </div>
+        </div>
 
-      menuToggle.setAttribute('aria-expanded', menuOpen);
+        <!-- STEP 3: TRAVEL DETAILS -->
+        <div class="form-step hidden" data-step="2">
+          <p class="mb-2 text-[10px] font-semibold uppercase tracking-[0.22em] text-[#A17E43]">
+            The finer details
+          </p>
+          <h3 class="font-editorial text-4xl text-[#102D23] sm:text-5xl">
+            Let's shape the possibilities.
+          </h3>
+          <p class="mt-3 text-sm leading-6 text-[#74786F]">
+            A few practical details help us understand what would make
+            this journey work beautifully for you.
+          </p>
 
-      if (menuOpen) {
+          <div class="mt-8 grid gap-6 sm:grid-cols-2">
+            <div>
+              <label for="departure" class="form-label">When would you like to travel?</label>
+              <input id="departure" name="departure" type="date" class="form-input" />
+              <p class="mt-2 text-[11px] text-[#8A8A80]">An approximate date is perfectly fine.</p>
+            </div>
 
-        mobileMenu.classList.remove(
-          'pointer-events-none',
-          'invisible',
-          'opacity-0'
-        );
+            <div>
+              <label for="flexibility" class="form-label">How flexible are your dates?</label>
+              <select id="flexibility" name="flexibility" class="form-input">
+                <option value="">Choose an option</option>
+                <option>Dates are fixed</option>
+                <option>Flexible by a few days</option>
+                <option>Flexible by a few weeks</option>
+                <option>Still exploring possibilities</option>
+              </select>
+            </div>
 
-        mobileMenu.classList.add(
-          'pointer-events-auto',
-          'visible',
-          'opacity-100'
-        );
+            <div>
+              <label for="duration" class="form-label">How long would you like to travel?</label>
+              <select id="duration" name="duration" class="form-input">
+                <option value="">Choose a duration</option>
+                <option>1–3 nights</option>
+                <option>4–6 nights</option>
+                <option>7–10 nights</option>
+                <option>11–14 nights</option>
+                <option>15+ nights</option>
+                <option>Help me decide</option>
+              </select>
+            </div>
 
-        menuLines[0].classList.add('rotate-45', 'top-1/2');
-        menuLines[1].classList.add('opacity-0');
-        menuLines[2].classList.add('-rotate-45', 'bottom-auto', 'top-1/2');
+            <div>
+              <label for="travellers" class="form-label">How many people will be travelling?</label>
+              <select id="travellers" name="travellers" class="form-input">
+                <option value="">Select travellers</option>
+                <option>1 traveller</option>
+                <option>2 travellers</option>
+                <option>3–4 travellers</option>
+                <option>5–8 travellers</option>
+                <option>9+ travellers</option>
+              </select>
+            </div>
 
-      } else {
+            <div class="sm:col-span-2">
+              <label for="investment" class="form-label">What investment range feels comfortable?</label>
+              <p class="mb-3 text-xs leading-5 text-[#74786F]">
+                This helps us recommend suitable experiences and stays.
+                Choose an approximate total budget for the group.
+              </p>
+              <select id="investment" name="investment" class="form-input">
+                <option value="">Prefer to discuss this personally</option>
+                <option>Under $2,000</option>
+                <option>$2,000–$5,000</option>
+                <option>$5,000–$10,000</option>
+                <option>$10,000–$20,000</option>
+                <option>$20,000+</option>
+                <option>Open to recommendations</option>
+              </select>
+              <p class="mt-2 text-[11px] text-[#8A8A80]">
+                Indicative total trip budget in USD, not a quotation.
+              </p>
+            </div>
 
-        mobileMenu.classList.remove(
-          'pointer-events-auto',
-          'visible',
-          'opacity-100'
-        );
+            <div class="sm:col-span-2">
+              <label for="extras" class="form-label">Anything else we should know?</label>
+              <textarea
+                id="extras"
+                name="extras"
+                rows="3"
+                placeholder="Special occasions, preferred pace, accessibility needs, accommodation preferences or details that matter to you..."
+                class="form-input resize-y"
+              ></textarea>
+            </div>
+          </div>
+        </div>
 
-        mobileMenu.classList.add(
-          'pointer-events-none',
-          'invisible',
-          'opacity-0'
-        );
+        <!-- STEP 4: PERSONAL CONNECTION -->
+        <div class="form-step hidden" data-step="3">
+          <p class="mb-2 text-[10px] font-semibold uppercase tracking-[0.22em] text-[#A17E43]">
+            Let's make it personal
+          </p>
+          <h3 class="font-editorial text-4xl text-[#102D23] sm:text-5xl">
+            Who are we planning this for?
+          </h3>
+          <p class="mt-3 text-sm leading-6 text-[#74786F]">
+            Leave us your details so our team can continue the conversation
+            and explore the right possibilities with you.
+          </p>
 
-        menuLines[0].classList.remove('rotate-45', 'top-1/2');
-        menuLines[1].classList.remove('opacity-0');
-        menuLines[2].classList.remove('-rotate-45', 'bottom-auto', 'top-1/2');
+          <div class="mt-8 grid gap-6 sm:grid-cols-2">
+            <div>
+              <label for="fullName" class="form-label">Your full name *</label>
+              <input id="fullName" name="fullName" type="text" required autocomplete="name" placeholder="How should we address you?" class="form-input" />
+            </div>
 
-      }
+            <div>
+              <label for="email" class="form-label">Email address *</label>
+              <input id="email" name="email" type="email" required autocomplete="email" placeholder="you@example.com" class="form-input" />
+            </div>
 
-    }
+            <div>
+              <label for="phone" class="form-label">WhatsApp / phone number *</label>
+              <input id="phone" name="phone" type="tel" required autocomplete="tel" placeholder="+255 ..." class="form-input" />
+            </div>
 
+            <div>
+              <label for="contactPreference" class="form-label">How would you prefer we contact you?</label>
+              <select id="contactPreference" name="contactPreference" class="form-input">
+                <option>WhatsApp</option>
+                <option>Email</option>
+                <option>Phone call</option>
+              </select>
+            </div>
+          </div>
 
-    menuToggle.addEventListener('click', toggleMenu);
+          <div class="mt-8 border-l-2 border-[#C8A96B] bg-[#F7F5EF] p-5 sm:p-6">
+            <p class="font-editorial text-2xl italic text-[#102D23]">
+              Thoughtfully planned. Personally considered.
+            </p>
+            <p class="mt-2 text-xs leading-6 text-[#74786F]">
+              Your answers help us understand your preferences. They are a
+              starting point for a conversation, not a commitment to book.
+              Availability, services and final pricing are confirmed separately.
+            </p>
+          </div>
 
+          <label class="mt-6 flex items-start gap-3 text-xs leading-5 text-[#74786F]">
+            <input id="consent" name="consent" type="checkbox" required class="mt-1 accent-[#102D23]" />
+            <span>I agree that Kavora may use these details to respond to my travel enquiry. *</span>
+          </label>
+        </div>
 
-    /* Close mobile menu when a link is clicked */
+        <!-- FORM FEEDBACK -->
+        <p id="form-error" class="mt-5 hidden text-sm text-red-700" role="alert"></p>
 
-    mobileLinks.forEach(link => {
+        <!-- NAVIGATION -->
+        <div class="mt-10 flex flex-col-reverse justify-between gap-4 border-t border-[#E4E0D6] pt-6 sm:flex-row sm:items-center">
+          <button
+            type="button"
+            id="back-button"
+            class="hidden self-start px-2 py-3 text-[10px] font-semibold uppercase tracking-[0.18em] text-[#74786F] transition hover:text-[#102D23]"
+          >
+            ← Previous step
+          </button>
 
-      link.addEventListener('click', () => {
+          <p class="text-[10px] leading-5 text-[#8A8A80] sm:max-w-[45%]">
+            No pressure. Just the beginning of something exceptional.
+          </p>
 
-        if (menuOpen) {
-          toggleMenu();
-        }
+          <button
+            type="button"
+            id="next-button"
+            class="flex items-center justify-center gap-6 bg-[#102D23] px-7 py-4 text-[10px] font-semibold uppercase tracking-[0.18em] text-white transition hover:bg-[#1D4535]"
+          >
+            Continue <span class="text-[#C8A96B]">→</span>
+          </button>
 
-      });
+          <button
+            type="submit"
+            id="submit-button"
+            class="hidden items-center justify-center gap-6 bg-[#102D23] px-7 py-4 text-[10px] font-semibold uppercase tracking-[0.18em] text-white transition hover:bg-[#1D4535]"
+          >
+            Begin my enquiry <span class="text-[#C8A96B]">→</span>
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
 
-    });
-
-
-
-    // Scroll reveal animation
-    const revealElements = document.querySelectorAll(".reveal");
-
-    if ("IntersectionObserver" in window) {
-      const revealObserver = new IntersectionObserver(
-        (entries, observer) => {
-          entries.forEach((entry) => {
-            if (entry.isIntersecting) {
-              entry.target.classList.add("visible");
-              observer.unobserve(entry.target);
-            }
-          });
-        },
-        {
-          threshold: 0.12,
-          rootMargin: "0px 0px -35px 0px"
-        }
-      );
-
-      revealElements.forEach((element) => {
-        revealObserver.observe(element);
-      });
-    } else {
-      revealElements.forEach((element) => {
-        element.classList.add("visible");
-      });
-    }
-
-     /* =========================================================
-     FOOTER REVEAL
-  ========================================================= */
-     (() => {
-  const initializeFooterReveal = () => {
-    const footerElements = document.querySelectorAll(".footer-reveal");
-    if (!footerElements.length) return;
-
-    if (!("IntersectionObserver" in window)) {
-      footerElements.forEach((element) => element.classList.add("is-visible"));
-      return;
-    }
-
-    const footerObserver = new IntersectionObserver(
-      (entries, observer) => {
-        entries.forEach((entry) => {
-          if (!entry.isIntersecting) return;
-          entry.target.classList.add("is-visible");
-          observer.unobserve(entry.target);
-        });
-      },
-      { threshold: 0.12, rootMargin: "0px 0px -50px 0px" }
-    );
-
-    footerElements.forEach((element, index) => {
-      element.style.transitionDelay = `${index * 80}ms`;
-      footerObserver.observe(element);
-    });
-  };
-
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", initializeFooterReveal, { once: true });
-  } else {
-    initializeFooterReveal();
+<style>
+  #kavora-form .form-label {
+    display: block;
+    margin-bottom: 10px;
+    color: #102D23;
+    font-size: 12px;
+    font-weight: 600;
   }
-})();
-  </script>
-  <script src="kavora-consultation.js"></script>
-  <script>/* ios hover */ document.addEventListener("touchstart", function() {}, true);</script>
+
+  #kavora-form .form-input {
+    width: 100%;
+    min-height: 48px;
+    border: 1px solid #DCD8CD;
+    background: #FDFCFA;
+    padding: 12px 14px;
+    color: #102D23;
+    font-size: 13px;
+    outline: none;
+    transition: border-color 200ms;
+  }
+
+  #kavora-form .form-input:focus {
+    border-color: #C8A96B;
+  }
+
+  #kavora-form .form-input::placeholder {
+    color: #A09F95;
+  }
+
+  #kavora-form .choice-card {
+    display: flex;
+    min-height: 54px;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #DCD8CD;
+    padding: 12px;
+    text-align: center;
+    font-size: 12px;
+    color: #646A61;
+    cursor: pointer;
+    transition: all 200ms;
+  }
+
+  #kavora-form .choice-option input:checked + .choice-card {
+    border-color: #102D23;
+    background: #102D23;
+    color: #F7F5EF;
+  }
+
+  #kavora-form .experience-card {
+    position: relative;
+    display: block;
+    height: 100%;
+    min-height: 140px;
+    border: 1px solid #E4E0D6;
+    background: #FDFCFA;
+    padding: 22px;
+    cursor: pointer;
+    transition: all 250ms;
+  }
+
+  #kavora-form .experience-card:hover {
+    border-color: #C8A96B;
+  }
+
+  #kavora-form .experience-option input:checked + .experience-card {
+    border-color: #102D23;
+    background: #F2F0E8;
+    box-shadow: inset 0 0 0 1px #102D23;
+  }
+
+  #kavora-form .experience-number {
+    display: block;
+    margin-bottom: 12px;
+    color: #A17E43;
+    font-size: 10px;
+    letter-spacing: 0.16em;
+  }
+
+  #kavora-form button:focus-visible,
+  #kavora-form label:focus-within {
+    outline-color: #C8A96B;
+    outline-offset: 3px;
+  }
+</style>
+
 <footer
   id="footer"
   class="relative overflow-hidden bg-kavora-green text-white"
@@ -2391,6 +2667,192 @@
   </style>
 
 </footer>
+
+
+  <!-- =====================================================
+       JAVASCRIPT
+  ====================================================== -->
+
+  <script>
+
+     const header = document.getElementById('site-header');
+    const menuToggle = document.getElementById('menu-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const menuLines = document.querySelectorAll('.menu-line');
+    const mobileLinks = document.querySelectorAll('.mobile-link');
+
+    let menuOpen = false;
+
+
+    /* Navbar scroll state */
+
+    window.addEventListener('scroll', () => {
+
+      if (window.scrollY > 40) {
+
+        header.classList.add(
+          'bg-kavora-green/95',
+          'backdrop-blur-xl',
+          'shadow-lg',
+          'shadow-black/10'
+        );
+
+        header.querySelector('nav').classList.remove('h-24');
+        header.querySelector('nav').classList.add('h-20');
+
+      } else {
+
+        header.classList.remove(
+          'bg-kavora-green/95',
+          'backdrop-blur-xl',
+          'shadow-lg',
+          'shadow-black/10'
+        );
+
+        header.querySelector('nav').classList.remove('h-20');
+        header.querySelector('nav').classList.add('h-24');
+
+      }
+
+    });
+
+
+    /* Mobile menu */
+
+    function toggleMenu() {
+
+      menuOpen = !menuOpen;
+
+      menuToggle.setAttribute('aria-expanded', menuOpen);
+
+      if (menuOpen) {
+
+        mobileMenu.classList.remove(
+          'pointer-events-none',
+          'invisible',
+          'opacity-0'
+        );
+
+        mobileMenu.classList.add(
+          'pointer-events-auto',
+          'visible',
+          'opacity-100'
+        );
+
+        menuLines[0].classList.add('rotate-45', 'top-1/2');
+        menuLines[1].classList.add('opacity-0');
+        menuLines[2].classList.add('-rotate-45', 'bottom-auto', 'top-1/2');
+
+      } else {
+
+        mobileMenu.classList.remove(
+          'pointer-events-auto',
+          'visible',
+          'opacity-100'
+        );
+
+        mobileMenu.classList.add(
+          'pointer-events-none',
+          'invisible',
+          'opacity-0'
+        );
+
+        menuLines[0].classList.remove('rotate-45', 'top-1/2');
+        menuLines[1].classList.remove('opacity-0');
+        menuLines[2].classList.remove('-rotate-45', 'bottom-auto', 'top-1/2');
+
+      }
+
+    }
+
+
+    menuToggle.addEventListener('click', toggleMenu);
+
+
+    /* Close mobile menu when a link is clicked */
+
+    mobileLinks.forEach(link => {
+
+      link.addEventListener('click', () => {
+
+        if (menuOpen) {
+          toggleMenu();
+        }
+
+      });
+
+    });
+
+
+
+    // Scroll reveal animation
+    const revealElements = document.querySelectorAll(".reveal");
+
+    if ("IntersectionObserver" in window) {
+      const revealObserver = new IntersectionObserver(
+        (entries, observer) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("visible");
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        {
+          threshold: 0.12,
+          rootMargin: "0px 0px -35px 0px"
+        }
+      );
+
+      revealElements.forEach((element) => {
+        revealObserver.observe(element);
+      });
+    } else {
+      revealElements.forEach((element) => {
+        element.classList.add("visible");
+      });
+    }
+
+     /* =========================================================
+     FOOTER REVEAL
+  ========================================================= */
+     (() => {
+  const initializeFooterReveal = () => {
+    const footerElements = document.querySelectorAll(".footer-reveal");
+    if (!footerElements.length) return;
+
+    if (!("IntersectionObserver" in window)) {
+      footerElements.forEach((element) => element.classList.add("is-visible"));
+      return;
+    }
+
+    const footerObserver = new IntersectionObserver(
+      (entries, observer) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add("is-visible");
+          observer.unobserve(entry.target);
+        });
+      },
+      { threshold: 0.12, rootMargin: "0px 0px -50px 0px" }
+    );
+
+    footerElements.forEach((element, index) => {
+      element.style.transitionDelay = `${index * 80}ms`;
+      footerObserver.observe(element);
+    });
+  };
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initializeFooterReveal, { once: true });
+  } else {
+    initializeFooterReveal();
+  }
+})();
+  </script>
+  <script src="kavora-consultation.js"></script>
+  <script>/* ios hover */ document.addEventListener("touchstart", function() {}, true);</script>
+
 
 </body>
 </html>

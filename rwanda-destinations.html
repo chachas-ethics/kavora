@@ -727,8 +727,12 @@
     </div>
   </section>
 
-  <!-- FOOTER -->
-  <footer
+ 
+<!-- =========================================================
+     12 — KAVORA FOOTER
+     ========================================================= -->
+
+<footer
   id="footer"
   class="relative overflow-hidden bg-kavora-green text-white"
 >
@@ -1381,11 +1385,19 @@
 
     @media (prefers-reduced-motion: reduce) {
 
-      .footer-reveal {
-        opacity: 1;
-        transform: none;
-        transition: none;
-      }
+      
+.footer-reveal {
+  opacity: 1;
+  transform: translateY(0);
+  transition:
+    opacity 1s cubic-bezier(.22, 1, .36, 1),
+    transform 1s cubic-bezier(.22, 1, .36, 1);
+}
+
+.footer-reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
 
       .footer-link::after {
         transition: none;
@@ -1529,8 +1541,6 @@
       revealElements.forEach(element => element.classList.add("visible"));
     }
 
-    // Current footer year.
-    document.getElementById("year").textContent = new Date().getFullYear();
 
      /* =========================================================
      FOOTER REVEAL
