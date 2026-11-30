@@ -916,3 +916,95 @@
       });
 
     });
+
+
+<!-- BASIC SEO -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Kavora Africa | Private Luxury Journeys Across Africa</title>
+
+<meta name="description" content="Discover Africa through private luxury journeys, exceptional safari experiences and carefully curated destinations with Kavora Africa.">
+
+<meta name="robots" content="index, follow">
+
+<link rel="canonical" href="https://YOUR-DOMAIN/">
+
+<!-- FAVICON -->
+<link rel="icon" type="image/png" href="/images/favicon.png">
+
+<!-- OPEN GRAPH: FACEBOOK & INSTAGRAM SHARING -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kavora Africa">
+<meta property="og:title" content="Kavora Africa | Private Luxury Journeys Across Africa">
+<meta property="og:description" content="Explore Africa through meaningful journeys, exceptional destinations and thoughtfully curated luxury travel experiences.">
+<meta property="og:url" content="https://YOUR-DOMAIN/">
+<meta property="og:image" content="https://YOUR-DOMAIN/images/kavora-social-preview.jpg">
+<meta property="og:image:alt" content="Luxury African travel experience by Kavora Africa">
+
+<!--Schema-->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TravelAgency",
+    "@id": "https://kavoraluxurytravel.com/#organization",
+    "name": "Kavora Africa Luxury Travel Concierge",
+    "url": "https://kavoraluxurytravel.com/",
+    "description": "Kavora Africa is a luxury travel concierge offering private journeys, exceptional safari experiences and carefully curated travel experiences across Africa.",
+    "areaServed": {
+      "@type": "Place",
+      "name": "Kavora Africa"
+    },
+     "sameAs": [
+    "https://web.facebook.com/profile.php?id=61596402525570",
+    "https://instagram.com/kavoraluxurytravel",
+    "YOUR-TRIPADVISOR-PROFILE-URL"
+  ]
+  }
+  </script>
+  <!--end-->
+
+
+
+
+
+
+
+
+
+   /* =========================================================
+     FOOTER REVEAL
+  ========================================================= */
+     (() => {
+  const initializeFooterReveal = () => {
+    const footerElements = document.querySelectorAll(".footer-reveal");
+    if (!footerElements.length) return;
+
+    if (!("IntersectionObserver" in window)) {
+      footerElements.forEach((element) => element.classList.add("is-visible"));
+      return;
+    }
+
+    const footerObserver = new IntersectionObserver(
+      (entries, observer) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add("is-visible");
+          observer.unobserve(entry.target);
+        });
+      },
+      { threshold: 0.12, rootMargin: "0px 0px -50px 0px" }
+    );
+
+    footerElements.forEach((element, index) => {
+      element.style.transitionDelay = `${index * 80}ms`;
+      footerObserver.observe(element);
+    });
+  };
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initializeFooterReveal, { once: true });
+  } else {
+    initializeFooterReveal();
+  }
+})();
